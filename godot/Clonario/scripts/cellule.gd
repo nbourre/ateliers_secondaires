@@ -151,4 +151,9 @@ func set_nom(new_name : String) -> void:
 func set_tous_objets_mangeables(objets : Array) -> void:
 	var tous_objets_mangeables := []
 	tous_objets_mangeables = objets
+
+	# Sans contrôleur (ou avec un contrôleur qui n'en a pas besoin), on ignore.
+	if controleur == null or not controleur.has_method("set_tous_objets_mangeables"):
+		return
+
 	controleur.set_tous_objets_mangeables(tous_objets_mangeables)

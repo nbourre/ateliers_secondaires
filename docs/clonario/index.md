@@ -64,18 +64,34 @@ Godot est principalement en anglais. En passant, être capable de lire l'anglais
 
 ## Étape 2 : Ouvrir Godot
 
+### Version Godot sur le Web
+
+!!! tip "Godot installé sur l'ordinateur"
+    Va directement à la [version Godot sur l'ordinateur](#version-godot-sur-lordinateur) si tu as déjà installé Godot sur ton ordinateur.
+
 1. Ouvre le navigateur **Edge** ou **Chrome**.
 2. Va à la page suivante : [https://tinyurl.com/gd4web](https://tinyurl.com/gd4web){target=_blank}
 3. Si une fenêtre surgit avec un texte, clique sur le bouton **Ok, don't show again**.
 
 <video controls src="assets/020_godot_web.mp4" title="Ouvrir Godot Web" autoplay muted loop></video>
 
-!!! tip "Godot installé sur l'ordinateur"
-    Si Godot est déjà installé sur ton ordinateur, tu peux l'utiliser à la place de la version web. Il suffit de glisser et déposer le fichier `Clonario.zip` dans la fenêtre des projets.
+### Version Godot sur l'ordinateur
+
+1. Regarde sur le bureau si tu n'y verrais pas l'icône de Godot. Si c'est le cas, double-clique dessus pour l'ouvrir.
+2. Sinon, clique sur le bouton **Démarrer** (l'icône de Windows en bas à gauche de l'écran).
+3. Ensuite, tape `Godot` dans la barre de recherche.
+4. Clique sur l'icône de Godot pour l'ouvrir.
+
+![Rechercher Godot dans le menu Démarrer](assets/godot_demarrage.png)
 
 ---
 
 ## Étape 3 : Ouvrir le projet
+
+!!! info "Godot Web ou Ordinateur?"
+    Fais seulement l'étape 3 qui correspond à ta version de Godot. Si tu utilises Godot Web, passe directement à la section **Godot Web**. Si tu utilises Godot sur l'ordinateur, passe à la section **Godot sur l'Ordinateur**.
+
+### **Godot Web**
 
 1. Clique sur le bouton **Sélection fichier**.
 2. Sélectionne le fichier que tu as téléchargé précédemment.
@@ -92,15 +108,39 @@ Godot est principalement en anglais. En passant, être capable de lire l'anglais
 
 ---
 
+### **Godot sur l'Ordinateur**
+
+1. Lance **Godot** sur ton ordinateur.
+    - La fenêtre du **gestionnaire de projets** s'ouvre.
+2. Ouvre l'**explorateur de fichiers** avec le raccourci `Windows + E`.
+    - La touche `Windows` est celle avec le logo de Windows, en bas à gauche du clavier.
+3. Dans le volet de gauche de l'explorateur, clique sur **Téléchargements**.
+4. Trouve le fichier `Clonario.zip`.
+    - **Ne double-clique pas dessus!** On ne veut pas l'ouvrir ni l'extraire.
+5. Place les deux fenêtres côte à côte, puis glisse et dépose le fichier `Clonario.zip` dans la fenêtre du gestionnaire de projets de Godot.
+6. Dans la fenêtre qui apparaît, donne un nom au projet comme « Jeu de cellules ».
+7. Clique sur **Importer** (ou **Importer et éditer**, selon ta version).
+    - Le projet s'ouvre dans l'éditeur après quelques instants.
+
+Cela devrait ressembler à ceci :
+
+<video controls src="assets/godot_ouvrir_projet.mp4" title="Ouvrir le projet" autoplay loop></video>
+
+
+---
+
 ## Étape 4 : L'environnement
 
-![Environnement de Godot](assets/030_environnement.png)
+![Environnement de Godot](assets/godot_environnement.png)
 
 Tu remarques que c'est probablement un environnement assez différent de ce à quoi tu es habitué. Les développeurs utilisent des logiciels très différents selon l'emploi qu'ils occupent. Ça peut aller du simple éditeur de texte à des environnements complexes de gestion de réseau, en passant par des logiciels spécialisés en programmation. Si tu fais des jeux vidéo plus tard, tu auras sûrement un logiciel semblable.
 
 Ne t'inquiète pas, comme on dit : *tu vas apprendre l'outil sur le tas!*
 
 L'environnement est divisé en plusieurs zones :
+
+![Les zones de l'environnement](assets/035_environnement_annoté.png)
+
 
 1. **Le volet Scène** (en haut à gauche) : affiche les éléments de la scène active.
 2. **Le système de fichiers** (en bas à gauche) : affiche les ressources du projet.
@@ -111,17 +151,19 @@ L'environnement est divisé en plusieurs zones :
 
 ## Étape 5 : Exploration
 
-### La zone de travail
-
-Étant donné que l'on part avec un projet déjà débuté, la première chose à faire est de regarder les ressources que l'on a. Les ressources peuvent être des images, des sons ou des éléments du jeu comme un personnage.
+Étant donné que l'on part avec un projet déjà débuté, la première chose à faire est de regarder ce que l'on a. Les **ressources** peuvent être des images, des sons ou des éléments du jeu comme un personnage.
 
 **Ne clique nulle part pour l'instant. Patience!**
 
-On remarque que la zone de travail a un onglet nommé `Monde` (dans la partie du centre, un peu à gauche). Il s'agit de la scène **Monde**.
+### La zone de travail
+
+Au centre, la zone de travail a un onglet nommé `monde` (en haut, un peu à gauche). Il s'agit de la scène **Monde**. Pour l'instant, il n'y a qu'un damier gris : c'est le fond du jeu. Pas grand-chose, mais on va la remplir plus tard!
+
+![La scène Monde au départ](assets/040_scene_monde.png)
 
 ### Le volet Scène
 
-Dans le volet de gauche, c'est la scène active dans la zone de travail qui est affichée.
+Le volet **Scène** (en haut à gauche) affiche les éléments de la scène ouverte dans la zone de travail. Pour la scène **Monde**, il y a seulement deux éléments : `Monde` et `Fond`.
 
 !!! note "C'est quoi une scène?"
     Une scène, c'est un peu comme une scène d'une pièce de théâtre. C'est l'assemblage de tous les éléments qui la composent : le personnage, le décor, les ennemis, les PNJ, etc.
@@ -130,14 +172,21 @@ Dans le volet de gauche, c'est la scène active dans la zone de travail qui est 
 
 ### Le système de fichiers
 
-Les ressources se retrouvent dans le volet inférieur gauche sous l'onglet **Système de fichiers**. On y voit `res://` et en dessous plusieurs dossiers : `assets`, `fallback`, `scenes` et `scripts`. On va les utiliser en temps et lieu.
+Les ressources se retrouvent dans le volet en bas à gauche, sous l'onglet **Système de fichiers**. On y voit `res://` et, en dessous, plusieurs dossiers : `assets`, `fallback`, `scenes`, `scripts` et `z_notes`. On va les utiliser en temps et lieu.
 
-- Le fichier `scenes/monde.tscn` représente la scène **Monde** qui est ouverte dans la zone de travail.
-    - Pour l'instant il n'y a pas grand-chose, mais on va la remplir plus tard.
-- Double-clique sur le fichier `scenes/cellule.tscn`. Ça ouvre la scène de la cellule.
-    - Remarque les onglets de la zone de travail : on devrait avoir `Monde` et `Cellule`.
-- Si tu cliques sur l'onglet `Monde`, le contenu du volet Scène revient à `Monde`.
-- Reviens à la scène de la cellule.
+1. Clique sur la petite flèche à gauche du dossier `scenes` pour l'ouvrir.
+    - Le fichier `monde.tscn` est écrit en bleu : c'est la scène **Monde**, celle qui est ouverte dans la zone de travail.
+
+    ![Le dossier scenes ouvert](assets/050_systeme_fichiers.png)
+
+2. Double-clique sur le fichier `cellule.tscn`. Ça ouvre la scène de la cellule.
+    - Remarque les onglets en haut de la zone de travail : il y a maintenant `monde` et `cellule`.
+    - Le volet Scène a changé : il montre maintenant les éléments de la cellule.
+
+    ![La scène de la cellule](assets/051_scene_cellule.png)
+
+3. Clique sur l'onglet `monde`. Le volet Scène revient à `Monde`.
+4. Reviens à la scène de la cellule en cliquant sur l'onglet `cellule`.
 
 ---
 
@@ -163,9 +212,15 @@ Tu remarques que la scène de la cellule a un contenu différent de la scène du
 
 Dans le volet Scène, on retrouve les nœuds qui composent la cellule :
 
-- **Le nœud parent** : devant le nœud, tu remarques l'icône d'un petit personnage. Il s'agit d'un nœud de type `CharacterBody2D` qui permet de gérer la physique du personnage. Ce nœud doit posséder d'autres nœuds pour bien fonctionner.
+![Les nœuds de la cellule](assets/060_noeuds_cellule.png)
+
+- **Cell** (le nœud parent) : devant le nœud, tu remarques l'icône d'un petit personnage. Il s'agit d'un nœud de type `CharacterBody2D` qui permet de gérer la physique du personnage. Tous les autres nœuds sont ses **enfants**.
 - **Circle** : contient le cercle qui représente la cellule.
-- **Activation** : définit la zone de détection de la cellule.
+- **Activation** : définit la zone de détection de la cellule. Son enfant `CollisionShape2D` donne la forme de cette zone.
+- **NameLabel** : affiche le nom de la cellule au-dessus d'elle.
+
+!!! info "Le ⚠️ à côté de Cell"
+    Ne t'en fais pas avec le petit triangle jaune. Godot nous avertit que le `CharacterBody2D` n'a pas de forme de collision directement sous lui. Dans notre jeu, ce n'est pas grave : c'est la zone `Activation` qui détecte la bouffe et les autres cellules. Tu peux l'ignorer!
 
 !!! note "Les animations 2D"
     Les animations dans un jeu vidéo 2D sont réalisées comme dans l'ancien temps : on affiche une séquence d'images, ou on fait des opérations géométriques (comme agrandir un cercle), à grande vitesse pour avoir l'illusion d'un mouvement.
@@ -174,18 +229,29 @@ Dans le volet Scène, on retrouve les nœuds qui composent la cellule :
 
 ## Étape 7 : Mettre la cellule dans le monde
 
-1. Sélectionne l'onglet de la scène `Monde`.
+1. Sélectionne l'onglet `monde` de la zone de travail.
 2. Glisse et dépose le fichier `scenes/cellule.tscn` sur le nœud `Monde` dans le volet Scène.
-3. La cellule apparaît dans la scène `Monde` à la position (0, 0).
-    - Appuie sur `F` pour centrer la vue sur la cellule.
-4. **Teste le jeu.** Dans le coin supérieur droit, clique sur le bouton **Play**.
+3. La cellule apparaît dans la scène `Monde` à la position (0, 0), sous le nom `Cell`.
+    - Si tu ne la vois pas, appuie sur `F` pour centrer la vue sur la cellule.
+
+    ![La cellule dans le monde](assets/070_cellule_dans_monde.png)
+
+4. **Renomme la cellule `Joueur`.** Double-clique sur `Cell` dans le volet Scène, tape `Joueur` et appuie sur `Entrée`.
+
+    !!! warning "Important"
+        Le nom `Joueur` est important, car le code du monde cherche le joueur avec ce nom-là. Écris-le exactement comme ça, avec un `J` majuscule!
+
+5. **Teste le jeu.** Dans le coin supérieur droit, clique sur le bouton **Play** (le triangle ▶).
+    - Une nouvelle fenêtre nommée **Clonario (DEBUG)** s'ouvre : c'est ton jeu!
 
 Que se passe-t-il? (1)
 { .annotate }
 
-1.  Pas grand-chose... La cellule est là, mais elle ne bouge pas. Ce n'est pas très excitant, mais on a quelque chose!
+1.  Pas grand-chose... La cellule est là, dans le coin en haut à gauche, mais elle ne bouge pas. Ce n'est pas très excitant, mais on a quelque chose!
 
-- Dans la barre supérieure, clique sur le `X` à côté de **Game** pour revenir au développement.
+![Premier test du jeu](assets/071_premier_test.png)
+
+- Pour arrêter le jeu, ferme la fenêtre du jeu ou clique sur le bouton **Arrêter** (le carré ■) dans le coin supérieur droit de Godot.
 
 ---
 
@@ -193,26 +259,35 @@ Que se passe-t-il? (1)
 
 Étant donné la complexité du jeu, j'ai déjà programmé les contrôles du joueur. Il faut seulement les brancher.
 
-1. Sélectionne la cellule que tu viens d'ajouter et renomme-la `Joueur`.
-2. Ajoute un nœud enfant `Camera2D` au `Joueur`.
-    - Rappel : pour ajouter un nœud enfant, clique-droit sur le nœud, sélectionne **Ajouter un nœud enfant...** et recherche le nœud désiré.
-3. Ajoute aussi un nœud enfant `ControleurJoueur` au `Joueur`.
+1. Ajoute un nœud enfant `Camera2D` au `Joueur`.
+    - Fais un clic droit sur `Joueur` et sélectionne **Ajouter un nœud enfant...**
+
+        ![Ajouter un nœud enfant](assets/080_ajouter_noeud_enfant.png)
+
+    - Dans la fenêtre **Créer un nouveau Node**, tape `Camera2D` dans la barre **Rechercher**, sélectionne-le et clique sur **Créer**.
+
+        ![Créer un nœud Camera2D](assets/081_creer_camera2d.png)
+
+2. Ajoute aussi un nœud enfant `ControleurJoueur` au `Joueur`, de la même façon.
+    - Attention de bien sélectionner `Joueur` avant, sinon le nœud sera ajouté au mauvais endroit!
 
 Voici à quoi devrait ressembler ta scène :
 
-![Scène avec le joueur](assets/080_scene_joueur.png)
+![Scène avec le joueur](assets/082_scene_joueur.png)
 
-!!! warning "Le ⚠️ à côté de Joueur"
-    C'est normal pour l'instant! La cellule ne sait pas encore quel contrôleur utiliser. On règle ça tout de suite.
+!!! info "Le ⚠️ à côté de Joueur"
+    C'est le même avertissement que dans la scène de la cellule. Tu peux l'ignorer! Par contre, la cellule ne sait pas encore quel contrôleur utiliser. On règle ça tout de suite.
 
-4. Sélectionne le nœud `Joueur`.
-5. À droite, dans le volet **Inspecteur**, tu devrais voir la propriété `Controleur` avec un bouton **Assigner...**
-6. Clique dessus.
-7. Dans la nouvelle fenêtre, sélectionne `ControleurJoueur` et clique sur **OK**.
+3. Sélectionne le nœud `Joueur`.
+4. À droite, dans le volet **Inspecteur**, tu devrais voir la propriété `Controleur` avec un bouton **Assigner...**
+5. Clique dessus.
+6. Dans la fenêtre **Sélectionner un nœud**, sélectionne `ControleurJoueur` et clique sur **OK**.
+
+    ![Sélectionner le contrôleur du joueur](assets/083_selectionner_controleur.png)
 
 <video controls src="assets/081_assigner_controleur.mp4" title="Assigner le contrôleur" autoplay muted loop></video>
 
-8. **Teste le jeu.** La cellule devrait suivre ta souris.
+7. **Teste le jeu.** La cellule devrait suivre ta souris, et la caméra suit la cellule.
 
 !!! tip "Les contrôles"
     - **Souris** : la cellule se déplace vers ta souris.
@@ -231,7 +306,11 @@ Voici à quoi devrait ressembler ta scène :
 ## Étape 9 : Ajouter de la bouffe
 
 1. Dans le dossier `scenes`, tu devrais voir `bouffe.tscn`.
-2. Glisse cette scène dans la scène `Monde`.
+2. Glisse cette scène dans la zone de travail, pas trop loin de ta cellule.
+    - Un nœud `Bouffe` apparaît dans le volet Scène.
+
+    ![La bouffe dans le monde](assets/090_bouffe_dans_monde.png)
+
 3. **Teste le jeu** et essaie de bouffer le morceau.
 
 Qu'arrive-t-il? (1)
@@ -249,10 +328,16 @@ Qu'arrive-t-il? (1)
 C'est bien que ça fonctionne, mais ça deviendrait long d'ajouter tous les morceaux de bouffe à la main. J'ai fait un **générateur** pour en mettre plus.
 
 1. Dans le dossier `scenes`, trouve le fichier `gen_bouffe.tscn`.
-2. Glisse-le dans le monde.
+2. Glisse-le sur le nœud `Monde` dans le volet Scène.
 3. Assure-toi que le nouveau nœud se nomme exactement `GenerateurBouffe`.
     - Sinon, renomme-le. Le nom est important, car le code le cherche avec ce nom-là!
-4. **Teste le jeu.**
+    - Dans l'**Inspecteur**, la propriété `Nb Food` indique combien de morceaux de bouffe seront créés (250).
+
+    ![Le générateur de bouffe](assets/091_generateur_bouffe.png)
+
+4. **Teste le jeu.** Il y a de la bouffe partout!
+
+    ![Le jeu avec le générateur de bouffe](assets/092_jeu_generateur_bouffe.png)
 
 <video controls src="assets/091_generateur_bouffe.mp4" title="Générateur de bouffe" autoplay muted loop></video>
 
@@ -268,12 +353,20 @@ Que serait un jeu sans un peu de compétition?
 
 ### Une cellule ennemie
 
-1. Trouve la scène `cellule.tscn` dans le dossier `scenes` et glisse-la dans le monde.
-2. Sélectionne la nouvelle cellule dans le volet Scène.
+1. Trouve la scène `cellule.tscn` dans le dossier `scenes` et glisse-la dans la zone de travail, à côté de ton joueur.
+2. Sélectionne la nouvelle cellule (`Cell`) dans le volet Scène.
 3. Ajoute-lui un nœud enfant `ControleurCellule`.
 4. Resélectionne la cellule dans le volet Scène.
 5. Dans l'**Inspecteur**, clique sur **Assigner...** à côté de `Controleur`.
-6. Sélectionne `ControleurCellule`.
+6. Sélectionne le `ControleurCellule` qui est **sous `Cell`** et clique sur **OK**.
+    - Attention de ne pas choisir le `ControleurJoueur`!
+
+    ![Sélectionner le contrôleur de la cellule](assets/101_selectionner_controleur_cellule.png)
+
+    Ta scène devrait ressembler à ceci :
+
+    ![La cellule ennemie](assets/102_cellule_ennemie.png)
+
 7. **Teste le jeu.**
 
 ### Plusieurs cellules
@@ -287,10 +380,18 @@ Que serait un jeu sans un peu de compétition?
 Ça fonctionne, mais comme pour la bouffe, ça serait long de créer toutes les cellules à la main. J'ai programmé un générateur de cellules.
 
 1. Supprime les cellules ennemies que tu as créées.
+    - Fais un clic droit sur la cellule et choisis **Supprimer**, puis confirme.
     - Attention de ne pas supprimer ton `Joueur`!
-2. Dans le dossier `scenes`, trouve le fichier `gen_cellule.tscn` et glisse-le sur le `Monde`.
+2. Dans le dossier `scenes`, trouve le fichier `gen_cellule.tscn` et glisse-le sur le nœud `Monde`.
 3. Assure-toi que le nouveau nœud se nomme exactement `GenerateurCellule`.
+    - Dans l'**Inspecteur**, `Nb Cellules` indique combien de cellules ennemies seront créées (25). Le générateur leur donne lui-même un `ControleurCellule`!
+
+    ![Le générateur de cellules](assets/103_generateur_cellule.png)
+
 4. **Teste le jeu.**
+
+    ![Le jeu avec les cellules ennemies](assets/104_jeu_generateur_cellule.png)
+
     - Va bouffer de la nourriture.
     - Quand tu es plus gros, essaie de bouffer des cellules.
     - Observe bien les cellules ennemies.
@@ -328,7 +429,9 @@ Une cellule contrôlée par l'ordinateur est toujours dans un seul **état** à 
 1. Va vers la ligne **332**. Elle devrait commencer par `func etat_fuite`.
 
     !!! tip "Aller à une ligne"
-        Dans l'éditeur de script de Godot, le raccourci `Ctrl + L` permet d'aller directement à un numéro de ligne.
+        Dans l'éditeur de script de Godot, le raccourci `Ctrl + L` (`Cmd + L` sur Mac) permet d'aller directement à un numéro de ligne.
+
+    ![La fonction etat_fuite actuelle](assets/110_etat_fuite_actuel.png)
 
 2. Prends quelques instants pour lire la fonction. En gros :
     - Elle met à jour l'énergie (ce sont des calculs).
@@ -354,7 +457,10 @@ Voici, en français, ce que la fonction de fuite doit faire :
 
 Tu vas remplacer le code de la fuite par celui que j'ai déjà programmé.
 
-1. Dans le dossier `fallback`, double-clique sur le fichier `code_fuite.txt`.
+1. Dans le dossier `fallback`, double-clique sur le fichier `code_fuite.txt`. Il s'ouvre dans l'éditeur de script.
+
+    ![Le fichier code_fuite.txt](assets/111_code_fuite.png)
+
 2. Sélectionne tout le code avec `Ctrl + A`.
 3. Copie-le avec `Ctrl + C`.
 4. Retourne dans le fichier `controleur_cellule.gd`.
