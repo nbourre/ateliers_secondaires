@@ -230,8 +230,9 @@ Dans le volet Scène, on retrouve les nœuds qui composent la cellule :
 ## Étape 7 : Mettre la cellule dans le monde
 
 1. Sélectionne l'onglet `monde` de la zone de travail.
-2. Glisse et dépose le fichier `scenes/cellule.tscn` sur le nœud `Monde` dans le volet Scène.
-3. La cellule apparaît dans la scène `Monde` à la position (0, 0), sous le nom `Cell`.
+2. Glisse et dépose le fichier `scenes/cellule.tscn` dans la zone de travail.
+3. La cellule apparaît dans la scène `Monde` sous le nom `Cell`.
+    - Tu peux le constater en regardant le volet Scène.
     - Si tu ne la vois pas, appuie sur `F` pour centrer la vue sur la cellule.
 
     ![La cellule dans le monde](assets/070_cellule_dans_monde.png)
@@ -279,7 +280,7 @@ Voici à quoi devrait ressembler ta scène :
     C'est le même avertissement que dans la scène de la cellule. Tu peux l'ignorer! Par contre, la cellule ne sait pas encore quel contrôleur utiliser. On règle ça tout de suite.
 
 3. Sélectionne le nœud `Joueur`.
-4. À droite, dans le volet **Inspecteur**, tu devrais voir la propriété `Controleur` avec un bouton **Assigner...**
+4. À droite, dans le volet **Inspecteur**, tu devrais voir la propriété `Controleur` avec un bouton **Assigner...** (Voir la vidéo ci-dessous).
 5. Clique dessus.
 6. Dans la fenêtre **Sélectionner un nœud**, sélectionne `ControleurJoueur` et clique sur **OK**.
 
@@ -328,7 +329,7 @@ Qu'arrive-t-il? (1)
 C'est bien que ça fonctionne, mais ça deviendrait long d'ajouter tous les morceaux de bouffe à la main. J'ai fait un **générateur** pour en mettre plus.
 
 1. Dans le dossier `scenes`, trouve le fichier `gen_bouffe.tscn`.
-2. Glisse-le sur le nœud `Monde` dans le volet Scène.
+2. Glisse-le dans la zone de travail. Tu devrais voir un nœud `GenerateurBouffe` dans le volet Scène.
 3. Assure-toi que le nouveau nœud se nomme exactement `GenerateurBouffe`.
     - Sinon, renomme-le. Le nom est important, car le code le cherche avec ce nom-là!
     - Dans l'**Inspecteur**, la propriété `Nb Food` indique combien de morceaux de bouffe seront créés (250).
